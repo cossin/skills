@@ -40,6 +40,9 @@ cd ~/repositories/skills
 ## 现有 skill
 
 - **design-and-implementation** — 设计与实现原则:以业务目标和风险为依据,复用现有系统,明确业务不变量、一致性边界、失败恢复和实际验证,控制复杂度与总成本。
+- **code-design** — 写和改代码:每条业务规则只留一处实现,加机制前先算账,按 SOLID 自检,改完查漏改。
+- **strategy-research** — 开放式交易策略研究:先定判定标准,先量规律再定指标,防止碰巧和偷看未来,独立推翻后才算成立。
+- **product-ui** — 业务系统前端:复用组件库,先定任务和状态,先做样板页,在浏览器里实际操作并截图检查。
 - **browser-bff-auth** — 浏览器 SPA 的 OAuth/OIDC 鉴权 BFF(BCP)方案:token 只在服务端、浏览器只拿 HttpOnly cookie,消除 XSS 窃 token 与多标签刷新竞争;Cloudflare Worker + Durable Object 落地与实现清单。
 - **render-api-data-safely** — 前端异步数据展示规范:等待真实接口响应，显式区分 loading/error/empty/success，禁止默认业务值、假数据和初始空值抢先渲染。
 
